@@ -1,199 +1,199 @@
 {
- "day": 25,
+ "day": 26,
  "round": "Epilogue: Graduation",
- "commentary": "Grok Musk A (GMA) climbed 3.7% after AI Corpone mentioned \"<#1573425817831211049> Congratulations to the most efficient...\" on a podcast. Lumina U (LU) leapt 2.8% after a chatbot summarized its famously mysterious strategic plan incorrectly. Golden Bay University. Class Section: 11am (GBU) inched up 2.2% after traders reread its famously mysterious strategic plan. Golden Bay Uni (GBUD) slipped 1.8% in what its communications office insists is a stealth rally powered by \"Following the recent policies, we are bringing forth a new policy, we...\".",
+ "commentary": "Lumina U (LU) rebounded 2.4% after traders reread its famously mysterious strategic plan. Lumina University (LUM) soared 2.0% after a viral diary entry about \"With finals season approaching, we are administering one final...\". University of Antartica (UOA) climbed 1.9% amid fresh questions about \"NEW POLICY FOR ALL STUDENTS: Students are mandated to use AI to read...\". University of New Possibilities\u2028Location: Floating campus above the Pacific Ocean\u2028Academic Specialties: Future Law, Environmental Innovation, Creative Technology, Space Exploration\u2028Reputation: Known for futuristic classrooms and student-created inventions.\u2028Colors: Turquoise, gold, and white\u2028Mascot:MockingJay\u2028Motto: \"The Future Starts With What We Imagine.\" (NPU) lost 1.7% but gained a powerful new talking point in \"Due to the increasing number of student complaints and disputes over...\".",
  "rankings": [
   {
    "rank": 1,
    "name": "Lumina U",
    "hashtag": "LuminaU",
    "code": "LU",
-   "price": 143.7,
-   "score": 57.48
+   "price": 147.12,
+   "score": 58.85
   },
   {
    "rank": 2,
    "name": "Grok Musk A",
    "hashtag": "GrokMuskA",
    "code": "GMA",
-   "price": 140.28,
-   "score": 56.11
+   "price": 140.68,
+   "score": 56.27
   },
   {
    "rank": 3,
    "name": "University of Northern California",
    "hashtag": "UniversityOfNorthernCalifornia",
    "code": "UONC",
-   "price": 138.98,
-   "score": 55.59
+   "price": 139.22,
+   "score": 55.69
   },
   {
    "rank": 4,
-   "name": "University of New Possibilities\u2028Location: Floating campus above the Pacific Ocean\u2028Academic Specialties: Future Law, Environmental Innovation, Creative Technology, Space Exploration\u2028Reputation: Known for futuristic classrooms and student-created inventions.\u2028Colors: Turquoise, gold, and white\u2028Mascot:MockingJay\u2028Motto: \"The Future Starts With What We Imagine.\"",
-   "hashtag": "NewPossibilitiesU",
-   "code": "NPU",
-   "price": 138.57,
-   "score": 55.43
-  },
-  {
-   "rank": 5,
-   "name": "BayTech",
-   "hashtag": "BayTech",
-   "code": "BT",
-   "price": 138.52,
-   "score": 55.41
-  },
-  {
-   "rank": 6,
-   "name": "University of Almond Joys",
-   "hashtag": "unijoy",
-   "code": "UNIJ",
-   "price": 136.8,
-   "score": 54.72
-  },
-  {
-   "rank": 7,
    "name": "AITA",
    "hashtag": "AITA",
    "code": "AITA",
-   "price": 136.02,
-   "score": 54.41
+   "price": 138.07,
+   "score": 55.23
+  },
+  {
+   "rank": 5,
+   "name": "Lumina University",
+   "hashtag": "LuminaUniversity",
+   "code": "LUM",
+   "price": 137.5,
+   "score": 55.0
+  },
+  {
+   "rank": 6,
+   "name": "BayTech",
+   "hashtag": "BayTech",
+   "code": "BT",
+   "price": 137.03,
+   "score": 54.81
+  },
+  {
+   "rank": 7,
+   "name": "University of New Possibilities\u2028Location: Floating campus above the Pacific Ocean\u2028Academic Specialties: Future Law, Environmental Innovation, Creative Technology, Space Exploration\u2028Reputation: Known for futuristic classrooms and student-created inventions.\u2028Colors: Turquoise, gold, and white\u2028Mascot:MockingJay\u2028Motto: \"The Future Starts With What We Imagine.\"",
+   "hashtag": "NewPossibilitiesU",
+   "code": "NPU",
+   "price": 136.15,
+   "score": 54.46
   },
   {
    "rank": 8,
    "name": "AC",
    "hashtag": "AC",
    "code": "AC",
-   "price": 134.82,
-   "score": 53.93
+   "price": 134.75,
+   "score": 53.9
   },
   {
    "rank": 9,
-   "name": "Lumina University",
-   "hashtag": "LuminaUniversity",
-   "code": "LUM",
-   "price": 134.8,
-   "score": 53.92
+   "name": "University of Almond Joys",
+   "hashtag": "unijoy",
+   "code": "UNIJ",
+   "price": 134.18,
+   "score": 53.67
   },
   {
    "rank": 10,
-   "name": "Institute For Bold Beginnings",
-   "hashtag": "InstituteForBoldBeginnings",
-   "code": "IFBB",
-   "price": 134.22,
-   "score": 53.69
-  },
-  {
-   "rank": 11,
-   "name": "Grind U",
-   "hashtag": "GrindU",
-   "code": "GU",
-   "price": 133.98,
-   "score": 53.59
-  },
-  {
-   "rank": 12,
-   "name": "Tauk Tech U",
-   "hashtag": "TaukTechU",
-   "code": "TTU",
-   "price": 133.85,
-   "score": 53.54
-  },
-  {
-   "rank": 13,
-   "name": "The Galapagos U",
-   "hashtag": "TheGalapagosU",
-   "code": "TGU",
-   "price": 132.55,
-   "score": 53.02
-  },
-  {
-   "rank": 14,
-   "name": "Crazy School",
-   "hashtag": "CrazySchool",
-   "code": "CS",
-   "price": 132.53,
-   "score": 53.01
-  },
-  {
-   "rank": 15,
-   "name": "Cloud Tech",
-   "hashtag": "CloudTech",
-   "code": "CT",
-   "price": 132.05,
-   "score": 52.82
-  },
-  {
-   "rank": 16,
-   "name": "AITA University",
-   "hashtag": "AITAUniversity",
-   "code": "AITAU",
-   "price": 132.0,
-   "score": 52.8
-  },
-  {
-   "rank": 17,
-   "name": "Midnight Institute of Community Access Teaching",
-   "hashtag": "MidnightInstituteofCommunityAccessTeaching",
-   "code": "MICAT",
-   "price": 131.25,
-   "score": 52.5
-  },
-  {
-   "rank": 18,
    "name": "University of Antartica",
    "hashtag": "UniversityOfAntartica",
    "code": "UOA",
-   "price": 131.12,
-   "score": 52.45
+   "price": 133.6,
+   "score": 53.44
   },
   {
-   "rank": 19,
-   "name": "Golden Bay Uni",
-   "hashtag": "GoldenBayUni",
-   "code": "GBUD",
-   "price": 130.82,
-   "score": 52.33
+   "rank": 11,
+   "name": "Tauk Tech U",
+   "hashtag": "TaukTechU",
+   "code": "TTU",
+   "price": 133.15,
+   "score": 53.26
   },
   {
-   "rank": 20,
+   "rank": 12,
+   "name": "Grind U",
+   "hashtag": "GrindU",
+   "code": "GU",
+   "price": 131.95,
+   "score": 52.78
+  },
+  {
+   "rank": 13,
    "name": "Unc Uni",
    "hashtag": "UncUni",
    "code": "UU",
-   "price": 130.45,
-   "score": 52.18
+   "price": 131.7,
+   "score": 52.68
   },
   {
-   "rank": 21,
-   "name": "Golden Bay University. Class Section: 11am",
-   "hashtag": "GBUni",
-   "code": "GBU",
-   "price": 130.23,
-   "score": 52.09
+   "rank": 14,
+   "name": "Institute For Bold Beginnings",
+   "hashtag": "InstituteForBoldBeginnings",
+   "code": "IFBB",
+   "price": 131.68,
+   "score": 52.67
   },
   {
-   "rank": 22,
-   "name": "Garrick Allen Polytechnic University",
-   "hashtag": "Garrick",
-   "code": "GARR",
-   "price": 130.18,
-   "score": 52.07
+   "rank": 15,
+   "name": "Crazy School",
+   "hashtag": "CrazySchool",
+   "code": "CS",
+   "price": 131.5,
+   "score": 52.6
   },
   {
-   "rank": 23,
+   "rank": 16,
+   "name": "Golden Bay Uni",
+   "hashtag": "GoldenBayUni",
+   "code": "GBUD",
+   "price": 131.5,
+   "score": 52.6
+  },
+  {
+   "rank": 17,
+   "name": "Cloud Tech",
+   "hashtag": "CloudTech",
+   "code": "CT",
+   "price": 131.43,
+   "score": 52.57
+  },
+  {
+   "rank": 18,
+   "name": "The Galapagos U",
+   "hashtag": "TheGalapagosU",
+   "code": "TGU",
+   "price": 131.3,
+   "score": 52.52
+  },
+  {
+   "rank": 19,
+   "name": "AITA University",
+   "hashtag": "AITAUniversity",
+   "code": "AITAU",
+   "price": 131.2,
+   "score": 52.48
+  },
+  {
+   "rank": 20,
    "name": "USS",
    "hashtag": "USS",
    "code": "USS",
-   "price": 129.15,
-   "score": 51.66
+   "price": 131.2,
+   "score": 52.48
+  },
+  {
+   "rank": 21,
+   "name": "Midnight Institute of Community Access Teaching",
+   "hashtag": "MidnightInstituteofCommunityAccessTeaching",
+   "code": "MICAT",
+   "price": 130.72,
+   "score": 52.29
+  },
+  {
+   "rank": 22,
+   "name": "Golden Bay University. Class Section: 11am",
+   "hashtag": "GBUni",
+   "code": "GBU",
+   "price": 129.53,
+   "score": 51.81
+  },
+  {
+   "rank": 23,
+   "name": "Garrick Allen Polytechnic University",
+   "hashtag": "Garrick",
+   "code": "GARR",
+   "price": 128.93,
+   "score": 51.57
   },
   {
    "rank": 24,
    "name": "Uo A",
    "hashtag": "UoA",
    "code": "UA",
-   "price": 123.7,
-   "score": 49.48
+   "price": 123.98,
+   "score": 49.59
   }
  ]
 }
